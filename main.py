@@ -58,7 +58,6 @@ MIN_CHARS = 1
 MAX_CHARS = 280
 
 
-
 def _check_type_and_encoding(text):
     """Entry must be a str that is encodable as UTF-8."""
     if not isinstance(text, str):
